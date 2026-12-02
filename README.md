@@ -2,7 +2,7 @@
 
 **Lead Mobile Engineer** · Flutter, Android & iOS · 12+ years in mobile
 
-I lead mobile teams and still write code every day. Most recently I led four Flutter engineers and a design team at a fintech, shipping two brands on Android, iOS and the web from one codebase.
+I lead mobile teams and still write code every day. Most recently I led four Flutter engineers and a design team at a fintech in the Philippines, shipping two brands on Android, iOS and the web from one codebase.
 
 ### 🛠️ What I work on
 
