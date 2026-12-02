@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Arash 👋
 
-<!--
-**Arashecash/Arashecash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Mobile Engineer** · Flutter, Android & iOS · 12+ years in mobile
 
-Here are some ideas to get you started:
+I lead mobile teams and still write code every day. Most recently I led four Flutter engineers and a design team at a fintech, shipping two brands on Android, iOS and the web from one codebase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I work on
+
+- 🚀 **CI/CD**: GitHub Actions pipelines that take a merge to the stores in 10-15 minutes
+- 🎨 **Design systems**: shared Flutter component libraries, built with designers
+- 🤖 **AI-assisted development**: shared team rules, so Claude Code, Cursor and Codex all build the same way
+- 📱 **Native when needed**: Kotlin and Swift plugins below Flutter, like a [VPN SDK](https://github.com/Arashecash/embedded-sdk) built with Google's Jigsaw team
+
+### 🧰 Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,androidstudio,java,spring,go,firebase,githubactions,figma&perline=11" alt="Flutter, Dart, Kotlin, Swift, Android, Java, Spring, Go, Firebase, GitHub Actions, Figma" />
+</p>
+
+### ✍️ Writing & talks
+
+- [Flutter Embedded VPN](https://medium.com/stackademic/flutter-embedded-vpn-c47144798995) · Medium
+- [How I Built a macOS Desktop Widget with Flutter](https://medium.com/stackademic/how-i-built-a-macos-desktop-widget-with-flutter-6805294f16f7) · Medium
+- [Introduction to gRPC and Protocol Buffers in Flutter](https://www.youtube.com/watch?v=pHbLJSHtoCs) · Talk · [demo code](https://github.com/Arashecash/grpc-demo)
+
+### 🎓 Teaching
+
+Volunteer university instructor since 2008. I teach Java and mobile programming and lead a team of teaching assistants each semester.
+
+### ⚡ Outside code
+
+- 🏔️ Hiking and mountain climbing
+- 💪 Calisthenics, three days a week
+- 📚 Reading, from technical books to novels
+- 🧸 Playing with my kids
+
+### 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/ar4sh/) · [Medium](https://medium.com/@ar4sh)
+
+🟢 Open to fully remote Lead Mobile Engineer roles.
