@@ -17,7 +17,7 @@ I lead mobile teams and still write code every day. Most recently I led four Flu
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,androidstudio,java,spring,go,firebase,githubactions,figma&perline=11" alt="Flutter, Dart, Kotlin, Swift, Android, Java, Spring, Go, Firebase, GitHub Actions, Figma" />
 </p>
 
-**AI tooling**
+### 🧠 AI tooling
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
