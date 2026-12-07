@@ -19,9 +19,12 @@ I lead mobile teams and still write code every day. Most recently I led four Flu
 
 ### ✍️ Writing & talks
 
+- [Flutter 3.50: The Migration Someone Has to Own](https://www.linkedin.com/feed/update/urn:li:activity:7530922446640619520/) · LinkedIn
+- [AI Made Our Team Faster at Creating Duplicate Code](https://www.linkedin.com/feed/update/urn:li:activity:7496997692259090432/) · LinkedIn
 - [Flutter Embedded VPN](https://medium.com/stackademic/flutter-embedded-vpn-c47144798995) · Medium
 - [How I Built a macOS Desktop Widget with Flutter](https://medium.com/stackademic/how-i-built-a-macos-desktop-widget-with-flutter-6805294f16f7) · Medium
 - [Introduction to gRPC and Protocol Buffers in Flutter](https://www.youtube.com/watch?v=pHbLJSHtoCs) · Talk · [demo code](https://github.com/Arashecash/grpc-demo)
+- More on [my portfolio](https://arashecash.github.io/#featured-section) and [LinkedIn](https://www.linkedin.com/in/ar4sh/)
 
 ### 🎓 Teaching
 
