@@ -28,6 +28,8 @@ I lead mobile teams and still write code every day. Most recently I led four Flu
 
 ### ✍️ Writing & talks
 
+- [Same Fake Job, Dozens of Accounts, One Website](https://lnkd.in/p/eTp_TyEW) · LinkedIn · [code](https://github.com/Arashecash/linkedin-red-flags)
+- [Your Résumé, Typed Into Every Form. Again.](https://lnkd.in/p/eHF9guzd) · LinkedIn
 - [Flutter 3.50: The Migration Someone Has to Own](https://www.linkedin.com/feed/update/urn:li:activity:7530922446640619520/) · LinkedIn
 - [AI Made Our Team Faster at Creating Duplicate Code](https://www.linkedin.com/feed/update/urn:li:activity:7496997692259090432/) · LinkedIn
 - [Flutter Embedded VPN](https://medium.com/stackademic/flutter-embedded-vpn-c47144798995) · Medium
